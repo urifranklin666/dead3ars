@@ -1,6 +1,7 @@
 import { randomInt } from 'node:crypto';
 import { db, findUserByEmail } from './db';
 import { createUser } from './auth';
+import { csvField } from './csv';
 import { loadModules } from './curriculum';
 import type { Status } from './progress';
 
@@ -312,12 +313,6 @@ export function gradebook(classId: number): Gradebook {
   });
 
   return { modules, rows };
-}
-
-/* ---------- CSV export ---------- */
-
-function csvField(value: string): string {
-  return /[",\r\n]/.test(value) ? `"${value.replace(/"/g, '""')}"` : value;
 }
 
 /* ---------- classwork: submissions, rubrics, and grades ---------- */

@@ -77,6 +77,7 @@ npm run start             # production server
 npm run lint              # eslint
 npm run typecheck         # tsc --noEmit
 npm run check:curriculum  # validate every module's frontmatter and shape
+npm run check:csv         # gradebook cells cannot open as spreadsheet formulas
 npm run seed              # demo users + progress
 npm run init:db           # create the schema and ensure an admin account
 npm run test:smoke        # end-to-end HTTP test (needs the server running)
