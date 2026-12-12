@@ -138,8 +138,8 @@ assessment:
       - "That injection is only possible in labs."
     answer: 1
     explain: >-
-      The value of the exercise is exactly this asymmetry. Prompt-level defences are advice;
-      capability-level defences are enforcement. Design so that a fully compromised model
+      The value of the exercise is exactly this asymmetry. Prompt-level defenses are advice;
+      capability-level defenses are enforcement. Design so that a fully compromised model
       still cannot cause unacceptable harm - that is the same principle as assuming a
       compromised workstation in module 8, applied to a new kind of host.
 ---
@@ -210,7 +210,7 @@ agent with a mail token are different incidents entirely.
 **Output is untrusted input.** The injection problem recurs one layer down if the model's
 answer reaches an interpreter.
 
-**Prompt-level defences are advice; capability-level defences are enforcement.** Design for a
+**Prompt-level defenses are advice; capability-level defenses are enforcement.** Design for a
 model that is fully compromised.
 
 ## Further reading

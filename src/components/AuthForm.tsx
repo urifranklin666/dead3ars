@@ -41,7 +41,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
   }
 
   return (
-    <form onSubmit={submit} className="dz-card space-y-4 p-6">
+    <form onSubmit={submit} className="dz-card dz-auth-card space-y-4 p-6 sm:p-7">
       {isRegister && (
         <label className="block">
           <span className="dz-label">Name</span>
@@ -126,7 +126,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
           <>
             No account?{' '}
             <Link href="/register" className="dz-link">
-              Enrol
+              Enroll
             </Link>
           </>
         )}
